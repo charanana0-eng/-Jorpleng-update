@@ -1,7 +1,7 @@
 {
- "v": "3.7.0",
- "file": "jorpleng-3.7.0.bin",
- "sha256": "6e05ba644ce2a80d8d1130f5a953ac4143fc7982de66658f24f23f758171afa6",
- "sig": "ICSMBK70KCyXyMNLuHayil1X3upZczJBCh2KnwlQHa23etLXCvPrWspOC3FxmEwwjK7Lo/EUXQxiZm0QRm99CA==",
- "notes": "Spotify ใช้ง่ายขึ้น ลงแอปแล้วล็อกอินครั้งเดียว กดเพลงแล้วเล่นเลย หาเพลงไทยใน Spotify เจอมากขึ้น"
+ "v": "3.7.1",
+ "file": "jorpleng-3.7.1.bin",
+ "sha256": "58a32aa461a4645f3313f8b4ddfc3dfc1c704844acadbe932af6c5bb30f75de3",
+ "sig": "z+61fG7ZadEfkEyv0TofYdqQpuEWrKv28yDTjY3p/6YZvteDmObcQyxKPzvbZOLVmlKmW7nbDIXkWhkvX2djBw==",
+ "notes": "Spotify เล่นเพลงฮิตใหม่ๆ ได้แล้ว เพลงที่เล่นใน Spotify ได้มีจุดเขียวบนปก สอนเพลงใหม่ให้แอปได้ด้วยลิงก์"
 }
