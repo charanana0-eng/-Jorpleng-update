@@ -1,7 +1,7 @@
 {
- "v": "3.6.1",
- "file": "jorpleng-3.6.1.bin",
- "sha256": "5717a68fd5124c93ef5d66ed602a5cb85ed93b6516a406da79c2f0b778ac6a18",
- "sig": "Ai/IuVi16gPG0yRhFdXCJ0OGcCQ/UoS9rrApzBvSSpurrLFIDFMqgXtVKpiA0mxhIwL3mIsuxR5a5EK4gNgRDA==",
- "notes": "ปุ่มอัปเดตอยู่แถบบนขวาตลอด เลือกเพลงตัวจริงก่อนเสมอ เนื้อเพลงขึ้นครบและตรงขึ้น Spotify แค่ล็อกอินแล้วกดเพลง"
+ "v": "3.7.0",
+ "file": "jorpleng-3.7.0.bin",
+ "sha256": "6e05ba644ce2a80d8d1130f5a953ac4143fc7982de66658f24f23f758171afa6",
+ "sig": "ICSMBK70KCyXyMNLuHayil1X3upZczJBCh2KnwlQHa23etLXCvPrWspOC3FxmEwwjK7Lo/EUXQxiZm0QRm99CA==",
+ "notes": "Spotify ใช้ง่ายขึ้น ลงแอปแล้วล็อกอินครั้งเดียว กดเพลงแล้วเล่นเลย หาเพลงไทยใน Spotify เจอมากขึ้น"
 }
