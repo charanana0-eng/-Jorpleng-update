@@ -1,7 +1,7 @@
 {
- "v": "3.7.1",
- "file": "jorpleng-3.7.1.bin",
- "sha256": "58a32aa461a4645f3313f8b4ddfc3dfc1c704844acadbe932af6c5bb30f75de3",
- "sig": "z+61fG7ZadEfkEyv0TofYdqQpuEWrKv28yDTjY3p/6YZvteDmObcQyxKPzvbZOLVmlKmW7nbDIXkWhkvX2djBw==",
- "notes": "Spotify เล่นเพลงฮิตใหม่ๆ ได้แล้ว เพลงที่เล่นใน Spotify ได้มีจุดเขียวบนปก สอนเพลงใหม่ให้แอปได้ด้วยลิงก์"
+ "v": "3.7.2",
+ "file": "jorpleng-3.7.2.bin",
+ "sha256": "35c54d85b8596ec5d4c630085ceb3be9db8453689cbe6544806eb50b8a408d79",
+ "sig": "XAS6gCov32k75ldIKMzky4qwPe3SqPUfrrA1WxVZU4l3EoUn3/GNrkV4XZgnpFbsBdo0R6+suPjakdLs8+muDw==",
+ "notes": "แก้ Spotify ไม่เล่น และหน้าต่าง Spotify ย่อเก็บเอง เห็นแค่จอเพลง"
 }
