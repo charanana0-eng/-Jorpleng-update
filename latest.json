@@ -1,7 +1,7 @@
 {
- "v": "3.7.2",
- "file": "jorpleng-3.7.2.bin",
- "sha256": "35c54d85b8596ec5d4c630085ceb3be9db8453689cbe6544806eb50b8a408d79",
- "sig": "XAS6gCov32k75ldIKMzky4qwPe3SqPUfrrA1WxVZU4l3EoUn3/GNrkV4XZgnpFbsBdo0R6+suPjakdLs8+muDw==",
- "notes": "แก้ Spotify ไม่เล่น และหน้าต่าง Spotify ย่อเก็บเอง เห็นแค่จอเพลง"
+ "v": "3.8.0",
+ "file": "jorpleng-3.8.0.bin",
+ "sha256": "ed857d91d6c841c358c4848697d1ff55e7698ed4ceef245cc430f65865266f75",
+ "sig": "ygSTdRMNXaHtnLe/crzvDshLLapUEe5HjChCFKqM5jnvMzb1nfMh28vcm86MruRooMENpA8K/I3we8xzp9awDA==",
+ "notes": "ปรับเสียง Spotify ได้จากในแอปแล้ว เลื่อนแถบเสียง หมุนลูกกลิ้งเมาส์ที่ปุ่มลำโพง หรือกดลูกศรขึ้นลง"
 }
